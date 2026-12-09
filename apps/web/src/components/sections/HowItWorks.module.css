@@ -28,6 +28,14 @@
 
 .figure {
   min-width: 0;
+  max-width: 28rem;
+}
+
+.figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: var(--border);
 }
 
 .figure figcaption {
