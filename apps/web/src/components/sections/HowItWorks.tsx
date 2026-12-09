@@ -1,5 +1,5 @@
+import Image from "next/image";
 import { howItWorks } from "@/content/site";
-import { ConceptDiagram } from "./ConceptDiagram";
 import styles from "./HowItWorks.module.css";
 
 export function HowItWorks() {
@@ -12,8 +12,14 @@ export function HowItWorks() {
       <h2 id="how-it-works-heading">{howItWorks.title}</h2>
 
       <figure className={styles.figure}>
-        <ConceptDiagram description={howItWorks.diagram.description} />
-        <figcaption>{howItWorks.diagram.caption}</figcaption>
+        <Image
+          src={howItWorks.image.src}
+          width={howItWorks.image.width}
+          height={howItWorks.image.height}
+          alt={howItWorks.image.alt}
+          sizes="(min-width: 60rem) 28rem, 100vw"
+        />
+        <figcaption>{howItWorks.image.caption}</figcaption>
       </figure>
 
       <div className={styles.text}>

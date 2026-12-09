@@ -1,12 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow_Condensed, Source_Sans_3 } from "next/font/google";
+import { Source_Sans_3 } from "next/font/google";
 import "./globals.css";
-
-const barlowCondensed = Barlow_Condensed({
-  variable: "--font-barlow-condensed",
-  subsets: ["latin"],
-  weight: ["600", "700"],
-});
 
 // Variable font, so no explicit weights are needed.
 const sourceSans = Source_Sans_3({
@@ -31,7 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${barlowCondensed.variable} ${sourceSans.variable}`}
+      className={sourceSans.variable}
     >
       <body>
         <a className="skip-link" href="#main">
